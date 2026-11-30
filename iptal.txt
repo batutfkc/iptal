@@ -1,0 +1,2 @@
+# BAT - iptal listesi (revoke list)
+# Iptal edilecek makine kimliklerini her satira bir tane yaz.
